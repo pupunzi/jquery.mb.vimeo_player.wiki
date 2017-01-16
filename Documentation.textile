@@ -150,7 +150,7 @@ For example:
 *Check the examples "here":http://pupunzi.com/mb.components/mb.vimeoPlayer/demo/demo_ext_methods.html*
 
 h2. Filters: (not yet available)
-From version 2.8.5 you can apply css filters to the video (<b>Except for IE that will not render CSS filters</b>). 
+(Except for IE that will not render CSS filters). 
 
 The available filters are:
 
