@@ -3,7 +3,7 @@ h1. jquery.mb.vimeoPlayer
 This is a jQuery component that let you play a Vimeo® movie in a chromeless player.
 You can even use a movie as background of your HTML page.
 
-!http://pupunzi.open-lab.com/wp-content/uploads/2010/06/DSC03762.jpg!
+!http://pupunzi.com/mb.components/mb.vimeoPlayer/vimeoPlayer.jpg!
 
 h3. go to "Demo page":http://pupunzi.com/#mb.components/mb.vimeoPlayer/vimeoPlayer.html
 go to the "Download page":http://pupunzi.open-lab.com/mb-jquery-components/mb-vimeoPlayer/
