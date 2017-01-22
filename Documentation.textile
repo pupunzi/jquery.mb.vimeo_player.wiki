@@ -5,8 +5,7 @@ You can even use a movie as background of your HTML page.
 
 !http://pupunzi.com/mb.components/mb.vimeoPlayer/vimeoPlayer.jpg!
 
-h3. go to "Demo page":http://pupunzi.com/#mb.components/mb.vimeoPlayer/vimeoPlayer.html
-go to the "Download page":http://pupunzi.open-lab.com/mb-jquery-components/mb-vimeoPlayer/
+h3. go to "Demo page":http://pupunzi.com/mb.components/mb.vimeoPlayer/demo/index.html
 
 h3. Available also as WordPress® component:
 go to the "WordPress® component page":https://wordpress.org/plugins/wp-vimeoplayer/
