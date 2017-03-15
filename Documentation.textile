@@ -146,7 +146,7 @@ Define how the video will behave once the window is resized; possible value are:
 For example:
 <pre><code><button onclick="jQuery('#[playerID]').v_setAlign('top,right')">Top/Right</button></code></pre>
 
-*Check the examples "here":http://pupunzi.com/mb.components/mb.vimeoPlayer/demo/index.html*
+*Check the examples "here":http://pupunzi.com/mb.components/mb.vimeo_player/demo/index.html*
 
 h2. Filters: (not yet available)
 (Except for IE that will not render CSS filters). 
