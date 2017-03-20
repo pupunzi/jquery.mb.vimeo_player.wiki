@@ -235,7 +235,7 @@ For example:
 <pre><code>
        var myPlayer = jQuery('#[playerID]').vimeo_player();
        myPlayer.on("VPTime", function (e) {
-            var currentTime = Math.floor(e.progress.seconds);
+            var currentTime = Math.floor(e.time.seconds);
             switch (currentTime) {
                 case 1:
                     myPlayer.v_addMask('assets/mask-2.png');
@@ -287,7 +287,7 @@ The player triggers a specific event for each state:
 * *VPFullScreenEnd*: When video exit full screen modality
 * *VPMuted*: When video is muted
 * *VPUnmuted*: When video is unmuted
-* *VPTime*: Fired every seconds (time is passed on the event object: e.progress)
+* *VPTime*: Fired every seconds (time is passed on the event object: e.time)
 
 You can use these events as follow:
 
@@ -298,7 +298,7 @@ jQuery('#[playerID]').on("VPEnd",function(e){
 });
 
 jQuery('#[playerID]').on("VPTime",function(e){
-   var currentTime = Math.floor(e.progress.seconds);
+   var currentTime = Math.floor(e.time.seconds);
    if(currentTime == 20) //if the player is at the 20th second
       //do something
 });
