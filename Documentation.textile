@@ -277,10 +277,9 @@ h2. Events
 
 The player triggers a specific event for each state:
 
-* *VPUnstarted*: Before the video start playing (time is passed on the event object)
-* *VPBuffering*: When video is buffering (time is passed on the event object)
 * *VPReady*: When the video is ready to start playing
 * *VPStart*: When the video start playing (time is passed on the event object)
+* *VPProgress*: fired every 200 ms when the video is in progress.
 * *VPPlay*: Each time the video change from paused to play.
 * *VPPause*: When the video pause (time is passed on the event object)
 * *VPEnd*: When video end; you can retrieve the time on the event object.
@@ -289,9 +288,8 @@ The player triggers a specific event for each state:
 * *VPMuted*: When video is muted
 * *VPUnmuted*: When video is unmuted
 * *VPTime*: Fired every seconds (time is passed on the event object: e.time)
-* *VPData*: Fired on feed data retrieved (prop are passed on the event object: e.prop)
 
-You can use these events to fire functions on a specific event as follow:
+You can use these events as follow:
 
 <pre><code>
 jQuery('#[playerID]').on("VPEnd",function(e){
