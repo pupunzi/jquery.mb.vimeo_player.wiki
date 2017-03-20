@@ -235,7 +235,7 @@ For example:
 <pre><code>
        var myPlayer = jQuery('#[playerID]').vimeo_player();
        myPlayer.on("VPTime", function (e) {
-            var currentTime = e.progress.seconds;
+            var currentTime = Math.floor(e.progress.seconds);
             switch (currentTime) {
                 case 1:
                     myPlayer.v_addMask('assets/mask-2.png');
