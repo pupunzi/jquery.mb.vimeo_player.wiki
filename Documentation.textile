@@ -50,6 +50,7 @@ h2. data-property:
   * *opacity*: 0 to 1 (number) define the opacity of the video.
   * *containment*: (string) the CSS selector of the DOM element where you want the video background; if not specified it takes the "body"; if set to "self" the player will be instanced on that element.
   * *optimizeDisplay*: true (boolean) will fit the video size into the window size optimizing the view.
+  * *mobileFallbackImage*: absolute/path/to/image (String) the path to an image used as fallback on mobile devices.
   * *loop*: false (boolean) or a number rapresenting how many times the video should loops once ended.
   * *vol*: 1 to 100 (number) set the volume level of the video.
   * *startAt*: 20 (number) Set the seconds the video should start at.
