@@ -1,11 +1,11 @@
-h1. jquery.mb.vimeoPlayer
+h1. jquery.mb.vimeo_player
 
 This is a jQuery component that let you play a Vimeo® movie in a chromeless player.
 You can even use a movie as background of your HTML page.
 
 !https://pupunzi.com/mb.components/mb.vimeo_player/vimeoPlayer.jpg!
 
-h3. go to "Demo page":http://pupunzi.com/mb.components/mb.vimeoPlayer/demo/index.html
+h3. go to "Demo page":http://pupunzi.com/mb.components/mb.vimeo_player/demo/index.html
 
 h3. Available also as WordPress® component:
 go to the "WordPress® component page":https://wordpress.org/plugins/wp-vimeoplayer/
@@ -20,10 +20,10 @@ If you want to run it locally on your computer you need a web server installed (
 h2. head inclusions:
 
 <pre><code>
-<link href="css/vimeoPlayer.css" media="all" rel="stylesheet" type="text/css">
+<link href="css/vimeo_player.css" media="all" rel="stylesheet" type="text/css">
 
 <script src="http://ajax.googleapis.com/ajax/libs/jquery/3.0.0/jquery.min.js"></script>
-<script src="inc/jquery.mb.vimeoPlayer.js"></script>
+<script src="inc/jquery.mb.vimeo_player.js"></script>
 
 </code></pre>
 
@@ -31,7 +31,7 @@ h2. JS call:
 
 <pre><code>
     jQuery(function(){
-      jQuery("#[playerID]").vimeoPlayer();
+      jQuery("#[playerID]").vimeo_player();
     });
 </code></pre>
 
@@ -64,9 +64,9 @@ h2. data-property:
   * *align*: 'ceter,center' (string) *From version 3.0.3*. Define how the video will behave once the window is resized; possible value are: 'top,bottom,left,right,center'; it accept a pair of value comma separated (ex: 'top,right' or 'bottom,left').
 
 
-h2. Using jquery.mb.vimeoPlayer:
+h2. Using jquery.mb.vimeo_player:
 
-*To initialize a vimeoPlayer as simple player:*
+*To initialize a vimeo_player as simple player:*
 
 <pre><code>
 <div id="P1" class="player" 
@@ -74,7 +74,7 @@ h2. Using jquery.mb.vimeoPlayer:
 </div>
 </code></pre>
 
-*To initialize a vimeoPlayer as background:*
+*To initialize a vimeo_player as background:*
 
 <pre><code>
 <div id="bgndVideo" class="player" 
@@ -82,7 +82,7 @@ h2. Using jquery.mb.vimeoPlayer:
 </div>
 </code></pre>
 
-*To initialize a vimeoPlayer as element background (from v. 1.2.1):*
+*To initialize a vimeo_player as element background (from v. 1.2.1):*
 
 <pre><code>
 <div id="P1" class="player" 
@@ -163,7 +163,7 @@ The available filters are:
 * contrast  : 1-400,
 * blur      : 1-100
 
-Below you can find the list of available methods to manage filters; all those methods can be called after the vimeoPlayer has been initialized.
+Below you can find the list of available methods to manage filters; all those methods can be called after the vimeo_player has been initialized.
 
 *jQuery.fn.v_applyFilter(filter, value)*
 Apply a css filter to the player; accept the name of the filter and the value.
@@ -206,13 +206,13 @@ Enables all the appied filters.
 For example:
 <pre><code><button onclick="jQuery('#[playerID]').v_enableFilters()">enable all filters</button></code></pre>
 
-*Check the examples "here":http://pupunzi.com/mb.components/mb.vimeoPlayer/demo/demo.html*
+*Check the examples "here":https://pupunzi.com/mb.components/mb.vimeo_player/demo*
 
 h2. Mask: (not yet available)
 
 You can apply a mask to the video. A mask is a png file that will overlay the video. 
 
-Below you can find the list of available methods to manage mask; all those methods can be called after the vimeoPlayer has been initialized.
+Below you can find the list of available methods to manage mask; all those methods can be called after the vimeo_player has been initialized.
 
 *jQuery.fn.v_addMask("path/to/mask")*
 Add a mask to the target video player. If you call the YTPAddMask method while a mask has been already applied the previous mask will be replaced.
@@ -233,7 +233,7 @@ For example:
 You can also use those method within the "YTPTime" event trigger to display a specific mask at a specific time during the video play.
 For example:
 <pre><code>
-       var myPlayer = jQuery('#[playerID]').vimeoPlayer();
+       var myPlayer = jQuery('#[playerID]').vimeo_player();
        myPlayer.on("VPTime", function (e) {
             var currentTime = e.time;
             switch (currentTime) {
@@ -257,12 +257,12 @@ For example:
 
 <pre><code>
        //Single mask
-       var myPlayer = jQuery("#[playerID]").vimeoPlayer({mask:'assets/mask-1.png'});
+       var myPlayer = jQuery("#[playerID]").vimeo_player({mask:'assets/mask-1.png'});
 </code></pre>
 Or:
 <pre><code>
        //Multiple masks time:mask
-       var myPlayer = jQuery("#[playerID]").vimeoPlayer({
+       var myPlayer = jQuery("#[playerID]").vimeo_player({
             mask:{
                 0:'assets/mask-1.png',  // at the beginning
                 5:'assets/mask-4.png',
@@ -272,8 +272,6 @@ Or:
             }
         });
 </code></pre>
-
-*Check the examples "here":http://pupunzi.com/mb.components/mb.vimeoPlayer/demo/demo-masked.html*
 
 h2. Events
 
