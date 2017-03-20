@@ -150,7 +150,6 @@ For example:
 *Check the examples "here":http://pupunzi.com/mb.components/mb.vimeo_player/demo/index.html*
 
 h2. Filters: (not yet available)
-(Except for IE that will not render CSS filters). 
 
 The available filters are:
 
