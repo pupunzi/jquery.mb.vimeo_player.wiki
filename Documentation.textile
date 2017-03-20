@@ -307,7 +307,3 @@ jQuery('#[playerID]').on("VPTime",function(e){
 h2. Google Analytics
 
 If you are tracking your site with Google Analytics each player included into a page will generate a ga_event to get statistics for that video under the "Behavior > Events" Google Analytics tab.
-
-h2. Remove ADs
-
-If you doesn't want ADs on your background video and you are the owner of it you can disable advertisings on your Vimeo channel as explained "here":http://candidio.com/blog/how-to-remove-ads-from-your-Vimeo-videos.
