@@ -45,7 +45,7 @@ h2. data-property:
 
   * *mute*:  true (boolean) mute the audio;
   * *showControls*: true (boolean) show or hide the player controls;
-  * *ratio*: '4/3', '16/9' or 'auto' (string) to set the aspect ratio of the movie; if 'auto' the aspect ratio will be retreived form the getDataFromFeed method.
+  * *ratio*: 4/3, 16/9 or any fraction (number) to set the aspect ratio of the movie.
   * *quality*: 'default' or "small", "medium", "large", "hd720", "hd1080", "highres".
   * *opacity*: 0 to 1 (number) define the opacity of the video.
   * *containment*: (string) the CSS selector of the DOM element where you want the video background; if not specified it takes the "body"; if set to "self" the player will be instanced on that element.
