@@ -55,6 +55,7 @@ h2. data-property:
   * *vol*: 1 to 100 (number) set the volume level of the video.
   * *startAt*: 20 (number) Set the seconds the video should start at.
   * *stopAt*: 20 (number) Set the seconds the video should stop at. If 0 is ignored.
+  * *show_vimeo_logo*: true (boolean) show the Vimeo logo on the bottom bar.
   * *autoPlay*: true (boolean) or false play the video once ready.
   * *addRaster*: false (boolean) Show or hide a raster image over the video.
   * *mask*: 'path/to/mask' or object {0:'path/to/mask1', 20:'path/to/mask2', ...} or false. *From version 3.0*. Add a mask to the player or a map of masks for each time specified.
