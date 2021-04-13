@@ -56,7 +56,6 @@ h2. data-property:
   * *startAt*: 20 (number) Set the seconds the video should start at.
   * *stopAt*: 20 (number) Set the seconds the video should stop at. If 0 is ignored.
   * *autoPlay*: true (boolean) or false play the video once ready.
-  * *showYTLogo*: true (boolean) Show or hide the YT logo and the link to the original video URL.
   * *addRaster*: false (boolean) Show or hide a raster image over the video.
   * *mask*: 'path/to/mask' or object {0:'path/to/mask1', 20:'path/to/mask2', ...} or false. *From version 3.0*. Add a mask to the player or a map of masks for each time specified.
   * *realfullscreen*: true (boolean) activate the new HTML5 full screen behavior.
